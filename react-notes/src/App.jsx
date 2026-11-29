@@ -8,7 +8,10 @@ import * as StateHooks from "./hooks/01-useState";
 import * as Conditionals from "./Phase-1-Foundations/Module-03-Fundamentals/06-conditional-rendering";
 import * as Lists from "./Phase-1-Foundations/Module-03-Fundamentals/07-rendering-lists";
 import * as UseEffect from "./Phase-1-Foundations/Module-04-Intermediate/01-use-effect";
-import * as UseEffectHooks from "./hooks/02-useEffect"
+import * as UseEffectHooks from "./hooks/02-useEffect";
+import * as Forms from "./Phase-1-Foundations/Module-04-Intermediate/02-forms";
+import * as Lifting from "./Phase-1-Foundations/Module-04-Intermediate/03-lifting-state-up";
+import * as Context from "./Phase-1-Foundations/Module-04-Intermediate/04-context-api";
 
 
 const App = () => {
@@ -47,7 +50,15 @@ const App = () => {
       {/* <Lists.Keys/> */}
 
       {/* <UseEffect.UseEffectBasics/> */}
-      <UseEffectHooks.DataFetch/>
+      {/* <UseEffectHooks.DataFetch/> */}
+
+      {/* <Forms.UncontrolledVsControlled/> */}
+      {/* <Forms.FormHandling/> */}
+      {/* <Forms.FormValidation/> */}
+      {/* <Forms.HookFormZod/> */}
+
+      {/* <Lifting.LiftingStateUp/> */}
+      <Context.UnderStandingContext/>
     </>
   )
 }
