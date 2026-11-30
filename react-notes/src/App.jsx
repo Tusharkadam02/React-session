@@ -16,6 +16,7 @@ import * as ContextHook from "./hooks/03-useContext/01-advance-context";
 import * as Reducer from "./Phase-2-Advance-concepts/Module-01-Advance-concepts/01-useReducer";
 import * as ReducerHook from "./hooks/04-useReducer";
 import * as Ref from "./Phase-2-Advance-concepts/Module-01-Advance-concepts/02-useRef";
+import * as MemoCallback from "./Phase-2-Advance-concepts/Module-01-Advance-concepts/03-useMemo-useCallback-memo"
 
 
 const App = () => {
@@ -69,7 +70,10 @@ const App = () => {
       {/* <ReducerHook.ReducerTodo/> */}
 
       {/* <Ref.DomRef/> */}
-      <Ref.PersistValue/>
+      {/* <Ref.PersistValue/> */}
+
+      {/* <MemoCallback.UseMemoExample/> */}
+      <MemoCallback.UseCallbackExample/>
     </>
   )
 }
