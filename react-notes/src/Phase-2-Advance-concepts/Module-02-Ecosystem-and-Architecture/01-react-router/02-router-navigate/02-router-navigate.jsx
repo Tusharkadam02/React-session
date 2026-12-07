@@ -1,8 +1,11 @@
 import React from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Layout from './layout'
-import { Home } from '../01-router-basics/pages'
+import Home from './home'
 import Login from './login'
+import NotFound from './not-found'
+import Dashboard from './dashboard'
+import Search from './search'
 
 const RouterNavigate = () => {
   return (
@@ -14,7 +17,9 @@ const RouterNavigate = () => {
           <Route path="/" element={<Layout />}>
             <Route index element={<Home />} />
             <Route path="/login" element={<Login />} />
-            <Route path="/dashboard" element={<h3>Dashboard</h3>} />
+            <Route path="/dashboard" element={<Dashboard/>} />
+            <Route path="/search" element={<Search/>} />
+            <Route path="*" element={<NotFound/>} />
           </Route>
         </Routes>
       </BrowserRouter>
@@ -22,4 +27,4 @@ const RouterNavigate = () => {
   );
 };
 
-export default RouterNavigate
+export default RouterNavigate;
