@@ -6,15 +6,15 @@ import RouterBasics  from './Phase-2-Advance-concepts/Module-02-Ecosystem-and-Ar
 import RouterNavigate from './Phase-2-Advance-concepts/Module-02-Ecosystem-and-Architecture/01-react-router/02-router-navigate/02-router-navigate.jsx'
 
 createRoot(document.getElementById('root')).render(
-  // <StrictMode>
-  //   <App />
-  // </StrictMode>,
+  <StrictMode>
+    <App />
+  </StrictMode>,
 
   // <StrictMode>
   //   <RouterBasics/>
   // </StrictMode>,
 
-  <StrictMode>
-    <RouterNavigate/>
-  </StrictMode>
+  // <StrictMode>
+  //   <RouterNavigate/>
+  // </StrictMode>
 );
