@@ -9,3 +9,5 @@ const Dashboard = () => {
 
     return <p>Dashboard (only visible when logged in)</p>;
 };
+
+export default Dashboard;
