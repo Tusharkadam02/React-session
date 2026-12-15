@@ -1,0 +1,15 @@
+{
+  "tasks": [
+    {
+      "text": "javaScript",
+      "completed": false,
+      "id": "RvmiVweLLZA"
+    },
+    {
+      "text": "Angular",
+      "completed": false,
+      "id": "xVOOLpU63D8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,96 @@
+//Step 1
+npm create vite@latest project-1-task-tracker
+
+> npx
+> cva project-1-task-tracker
+
+
+create-vite v9.4.0
+
+│
+◇  Select a framework:
+│  React
+│
+◇  Select a variant:
+│  TypeScript
+│
+◇  Which linter to use?
+│  ESLint
+│
+◇  Add Vite DevTools?
+│  Yes
+│
+◇  Install with npm and start now?
+│  Yes
+│
+◇  Scaffolding project in D:\Java\React\react-session\project-1-task-tracker...
+│
+◇  Installing dependencies with npm...
+
+// Step 2 (packages install)
+
+npm i zustand
+npm i @tanstack/react-query
+npm i lucide-react
+npm i class-variance-authority
+npm i tailwind-merge
+npm i clsx
+
+// Step 3 (Tailwind setup)
+
+npm install tailwindcss @tailwindcss/vite
+
+//src/index.css
+@import "tailwindcss";
+
+//project-1-task-tracker\tsconfig.json
+
+"compilerOptions": {
+    // ...
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+    // ...
+  }
+
+//project-1-task-tracker\tsconfig.app.json
+"compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+
+npm install -D @types/node
+
+//project-1-task-tracker\vite.config.ts
+import path from "path"
+import tailwindcss from "@tailwindcss/vite"
+import react from "@vitejs/plugin-react"
+import { defineConfig } from "vite"
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
+    },
+  },
+})
+
+// explore https://tailwindcss.com/ for styles
+
+// Step 4
+npx shadcn@latest init
+//Redix ui
+//Nova
+
+// Step 5
+npx shadcn@latest add card input button checkbox
+
+
+// npm i -D json-server
