@@ -9,6 +9,36 @@
       "text": "Angular",
       "completed": false,
       "id": "xVOOLpU63D8"
+    },
+    {
+      "text": "html",
+      "completed": false,
+      "id": "Mal8YwONyLc"
+    },
+    {
+      "text": "html5",
+      "completed": true,
+      "id": "vlMd_cpjKvA"
+    },
+    {
+      "text": "css",
+      "completed": false,
+      "id": "Ow3QSPFtPr0"
+    },
+    {
+      "text": "css3",
+      "completed": true,
+      "id": "hDTVNypWQGg"
+    },
+    {
+      "text": "Angular 22",
+      "completed": true,
+      "id": "jKUlsb_yEOk"
+    },
+    {
+      "text": "es6",
+      "completed": false,
+      "id": "3VNMLzr7sAY"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

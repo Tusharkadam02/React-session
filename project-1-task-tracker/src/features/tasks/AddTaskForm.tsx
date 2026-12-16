@@ -8,9 +8,14 @@ const AddTaskForm = () => {
     const [text, setText] = useState("");
     const addTask = useCreateTask();
 
-    const handleSubmit = (e: React.FormEvent<HTMLFormElement>)=>{
+    const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-        addTask.mutate(text);
+
+        const trimmedText = text.trim();
+        if(!trimmedText) return;
+
+        addTask.mutate(trimmedText);
+        setText("");
     };
 
     return (

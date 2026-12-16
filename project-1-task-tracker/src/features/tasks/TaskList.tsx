@@ -1,11 +1,26 @@
 import { useTasks } from "@/hooks/useTask"
 import { Loader2 } from "lucide-react";
 import TaskItem from "./TaskItem";
+import { useFilterStore } from "@/store/useFilterStore";
+import { useMemo } from "react";
 
 const TaskList = () => {
     const { data: tasks, isLoading, isError, error } = useTasks();
+    const filter = useFilterStore((state) => state.filter);
+    const search = useFilterStore((state) => state.search);
 
-    if(isLoading)
+    const filteredTasks = useMemo(() => {
+        if(!tasks) return [];
+        return tasks
+         .filter((task) => {
+            if( filter === "active") return !task.completed;
+            if( filter === "completed") return task.completed;
+            return true; //all tasks
+         })
+         .filter((task) => task.text.toLowerCase().includes(search.toLowerCase())); 
+    }, [tasks, filter, search])
+
+    if (isLoading)
         return(
             <div className="flex justify-center items-center gap-2 h-64">
                 <Loader2 className="size-4 animate-spin" />
@@ -13,7 +28,7 @@ const TaskList = () => {
             </div>
     );
 
-    if( isError )
+    if (isError)
         return (
             <div className="flex justify-center items-center h-64 text-destructive">
                 Error: {error.message}
@@ -29,7 +44,7 @@ const TaskList = () => {
 
     return (
         <ul className="flex flex-col gap-2">
-            {tasks?.map((task)=>(
+            {filteredTasks?.map((task)=>(
                 <TaskItem key={task.id} task={task} />
             ))}
         </ul>
