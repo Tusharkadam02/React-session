@@ -3,6 +3,7 @@ import React from 'react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './components/ui/card';
 import AddTaskForm from './features/tasks/AddTaskForm';
 import TaskList from './features/tasks/TaskList';
+import TaskFilters from './features/tasks/TaskFilters';
 
 function App(){
   return (
@@ -15,6 +16,7 @@ function App(){
 
         <CardContent className="flex flex-col gap-4">
           <AddTaskForm/>
+          <TaskFilters />
           <TaskList />
         </CardContent>
       </Card>
