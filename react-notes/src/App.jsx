@@ -74,6 +74,7 @@ const App = () => {
 
       {/* <Reducer.CountReducer/> */}
       {/* <ReducerHook.ReducerTodo/> */}
+      <ReducerHook.ContextReducer/>
 
       {/* <Ref.DomRef/> */}
       {/* <Ref.PersistValue/> */}
@@ -86,7 +87,7 @@ const App = () => {
       {/* <CustomHook.UseDebounceComp/> */}
       {/* <StateManagement.ZustandComp/> */}
       {/* <StateManagement.ReduxToolkitComp/> */}
-      <ReactQuery.ReactQueryBasics/>
+      {/* <ReactQuery.ReactQueryBasics/> */}
     </>
   )
 }
